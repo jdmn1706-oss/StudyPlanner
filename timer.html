@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Timer - Smart Study Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">📚 Smart Study Planner</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 style="text-align: center; color: var(--primary-blue); margin-bottom: 2rem;">Focus Timer (Pomodoro)</h1>
+
+        <div class="timer-container">
+            <div class="timer-mode" id="timer-mode">Study Time</div>
+            <div class="timer-display" id="timer-display">25:00</div>
+            <div class="timer-controls">
+                <button class="btn btn-primary" id="start-btn">Start</button>
+                <button class="btn btn-secondary" id="pause-btn" style="display: none;">Pause</button>
+                <button class="btn btn-danger" id="reset-btn">Reset</button>
+            </div>
+            <p style="margin-top: 2rem; color: var(--text-gray); font-size: 0.9rem;">
+                ⏱️ Pomodoro Technique: 25 minutes of focused study, followed by a 5-minute break.
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Made with ♥ for students</p>
+    </footer>
+
+    <script src="js/timer.js"></script>
+</body>
+</html>
+

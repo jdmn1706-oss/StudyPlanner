@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Smart Study Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">📚 Smart Study Planner</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 style="text-align: center; color: var(--primary-blue); margin-bottom: 2rem;">Your Study Dashboard</h1>
+        
+        <div class="dashboard">
+            <a href="timetable.html" class="dashboard-card">
+                <div class="dashboard-card-icon">📅</div>
+                <h2>Study Timetable</h2>
+                <p>Organize your study schedule by day and time</p>
+            </a>
+
+            <a href="tasks.html" class="dashboard-card">
+                <div class="dashboard-card-icon">✅</div>
+                <h2>Task Tracker</h2>
+                <p>Track your tasks and mark them as completed</p>
+            </a>
+
+            <a href="goals.html" class="dashboard-card">
+                <div class="dashboard-card-icon">🎯</div>
+                <h2>Study Goals</h2>
+                <p>Set weekly or monthly goals and track progress</p>
+            </a>
+
+            <a href="timer.html" class="dashboard-card">
+                <div class="dashboard-card-icon">⏱️</div>
+                <h2>Focus Timer</h2>
+                <p>Pomodoro technique for focused study sessions</p>
+            </a>
+        </div>
+
+        <section class="quotes-section" style="margin-top: 3rem;">
+            <div class="quote" id="quote-1">
+                "Small daily progress leads to big results."
+            </div>
+            <div class="quote hidden" id="quote-2">
+                "Consistency is more important than intensity."
+            </div>
+            <div class="quote hidden" id="quote-3">
+                "Your future is created by what you do today."
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ♥ for students</p>
+    </footer>
+
+    <script>
+        // Rotating motivational quotes
+        const quotes = [
+            document.getElementById('quote-1'),
+            document.getElementById('quote-2'),
+            document.getElementById('quote-3')
+        ];
+
+        let currentQuote = 0;
+
+        function showNextQuote() {
+            quotes[currentQuote].classList.add('hidden');
+            currentQuote = (currentQuote + 1) % quotes.length;
+            quotes[currentQuote].classList.remove('hidden');
+        }
+
+        // Rotate quotes every 4 seconds
+        setInterval(showNextQuote, 4000);
+    </script>
+</body>
+</html>
+

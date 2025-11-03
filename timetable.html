@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Timetable - Smart Study Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">📚 Smart Study Planner</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1 style="text-align: center; color: var(--primary-blue); margin-bottom: 2rem;">Study Timetable</h1>
+
+        <div class="form-container">
+            <h2 style="margin-bottom: 1.5rem; color: var(--primary-blue);">Add Study Session</h2>
+            <form id="timetable-form">
+                <div class="form-group">
+                    <label for="subject">Subject Name</label>
+                    <input type="text" id="subject" required placeholder="e.g., Mathematics, Physics">
+                </div>
+                <div class="form-group">
+                    <label for="day">Day of Week</label>
+                    <select id="day" required>
+                        <option value="">Select Day</option>
+                        <option value="Monday">Monday</option>
+                        <option value="Tuesday">Tuesday</option>
+                        <option value="Wednesday">Wednesday</option>
+                        <option value="Thursday">Thursday</option>
+                        <option value="Friday">Friday</option>
+                        <option value="Saturday">Saturday</option>
+                        <option value="Sunday">Sunday</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="time">Time Slot</label>
+                    <input type="text" id="time" required placeholder="e.g., 4PM-5PM or 10:00 AM - 11:30 AM">
+                </div>
+                <button type="submit" class="btn btn-primary">Add to Timetable</button>
+            </form>
+        </div>
+
+        <div class="timetable-container">
+            <h2 style="margin-bottom: 1rem; color: var(--primary-blue);">Your Weekly Schedule</h2>
+            <div id="timetable-message" style="text-align: center; padding: 2rem; color: var(--text-gray);">
+                No study sessions added yet. Add your first session above!
+            </div>
+            <table id="timetable-table" style="display: none;">
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Day</th>
+                        <th>Time Slot</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="timetable-body">
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <p>Made with ♥ for students</p>
+    </footer>
+
+    <script src="js/timetable.js"></script>
+</body>
+</html>
+
